@@ -6,6 +6,8 @@ Ledger is a frontend web application developed to work with an existing backend 
 
 This project is being developed to integrate with the Ledger backend, allowing users to register, log in, and access dashboard features through API communication.
 
+Author: Adepoju E. Moradeyo
+
 ## Technologies Used
 
 - Next.js 16
